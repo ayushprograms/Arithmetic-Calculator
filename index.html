@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Calculator</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<h1 id="title">Arithmetic Calculator</h1>
+	<hr>
+	<div id="box">
+		<center>
+			<button id="result"></button> <!-- result will display here -->
+		</center>
+		<input type="number" id="first" placeholder="First No.">
+		<input type="number" id="second" placeholder="Second No.">
+		<!-- Arithmetic Operator -->
+		<center>
+			<button id="add" onclick="add()">Add (+)</button>
+			<button id="subtract" onclick="subtract()">Subtract (-)</button>
+			<button id="multiply" onclick="multiply()">Multiply (x)</button>
+			<button id="divide" onclick="divide()">Divide (/)</button>
+			<button id="reminder" onclick="reminder()">Reminder (%)</button>
+			<button class="button" onclick="resetCalc()" id="reset">Reset</button>
+		</center>
+	</div>
+
+	<!-- Footer Section -->
+	<footer id="footer">
+		<div class="footer-content">
+			<div class="footer-section">
+				<h3>Developer</h3>
+				<p>Developed by <strong>Ayush Rajput</strong></p>
+			</div>
+			<div class="footer-section">
+				<h3>Follow Us</h3>
+				<div class="social-links">
+					<a href="https://youtube.com/@ayushtech_code?si=c-u6Lh8SeYT0eoH4" target="_blank" title="Ayush Tech Code">📺 Ayush Tech Code</a>
+					<a href="https://youtube.com/@contentcapsuleshort?si=2WzzGy6A3Vg663tr" target="_blank" title="Content Capsule Short">📺 Content Capsule Short</a>
+				</div>
+			</div>
+			<div class="footer-section">
+				<h3>Quick Links</h3>
+				<p>Support • Privacy • Terms</p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>&copy; 2026 All Rights Reserved. Made with ❤️ by Ayush Rajput</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
